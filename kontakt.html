@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Stopite v stik s CyberShield ali pošljite povpraševanje po storitvi.">
+  <title>Kontakt | CyberShield</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#vsebina">Preskoči na vsebino</a>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">CS</span>CyberShield</a>
+      <nav class="site-nav" aria-label="Glavna navigacija">
+        <a href="index.html">Domov</a>
+        <a href="o-nas.html">O nas</a>
+        <a href="storitve.html">Storitve</a>
+        <a href="index.html#nasveti">Nasveti</a>
+        <a href="index.html#novice">Novice</a>
+        <a href="opis-storitve.html#izobrazevanje">Izobraževanja</a>
+        <a href="kontakt.html" aria-current="page">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page" id="vsebina">
+    <nav class="breadcrumbs" aria-label="Pot do strani">
+      <ol>
+        <li><a href="index.html">Domov</a></li>
+        <li aria-current="page">Kontakt</li>
+      </ol>
+    </nav>
+
+    <h1>Kontakt in povpraševanje</h1>
+
+    <div class="contact-layout">
+      <div class="contact-form-area">
+        <div class="form-tabs" role="tablist">
+          <button class="form-tab" role="tab" aria-selected="false" aria-controls="tab-splosno" id="btn-splosno">Splošno sporočilo</button>
+          <button class="form-tab active" role="tab" aria-selected="true" aria-controls="tab-povprasevanje" id="btn-povprasevanje">Povpraševanje po storitvi</button>
+        </div>
+
+        <div id="tab-splosno" class="tab-panel panel" role="tabpanel" aria-labelledby="btn-splosno" hidden>
+          <form>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ime-s">Ime in priimek</label>
+                <input type="text" id="ime-s" placeholder="Janez Novak" required>
+              </div>
+              <div class="form-group">
+                <label for="email-s">E-pošta</label>
+                <input type="email" id="email-s" placeholder="ime@podjetje.si" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="sporocilo-s">Sporočilo</label>
+              <textarea id="sporocilo-s" rows="5" placeholder="Opišite, kaj potrebujete ..." required></textarea>
+            </div>
+            <label class="checkbox-label">
+              <input type="checkbox" required>
+              Strinjam se z obdelavo osebnih podatkov
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="button">Pošlji</button>
+              <button type="reset" class="button button-outline">Prekliči</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="tab-povprasevanje" class="tab-panel panel" role="tabpanel" aria-labelledby="btn-povprasevanje">
+          <form>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ime">Ime in priimek</label>
+                <input type="text" id="ime" placeholder="Janez Novak" required>
+              </div>
+              <div class="form-group">
+                <label for="email">E-pošta</label>
+                <input type="email" id="email" placeholder="ime@podjetje.si" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="podjetje">Podjetje</label>
+                <input type="text" id="podjetje" placeholder="Ime podjetja">
+              </div>
+              <div class="form-group">
+                <label for="telefon">Telefon</label>
+                <input type="tel" id="telefon" placeholder="+386 ...">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="storitev">Storitev</label>
+              <select id="storitev">
+                <option value="">Izberite storitev</option>
+                <option value="zascita">Zaščita računalnikov in omrežij</option>
+                <option value="testiranje">Varnostno testiranje</option>
+                <option value="svetovanje">Svetovanje</option>
+                <option value="podatki">Zaščita osebnih in poslovnih podatkov</option>
+                <option value="izobrazevanje">Izobraževanje zaposlenih</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="sporocilo">Sporočilo</label>
+              <textarea id="sporocilo" rows="5" placeholder="Opišite, kaj potrebujete ..." required></textarea>
+            </div>
+            <label class="checkbox-label">
+              <input type="checkbox" required>
+              Strinjam se z obdelavo osebnih podatkov
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="button">Pošlji</button>
+              <button type="reset" class="button button-outline">Prekliči</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <aside class="contact-sidebar">
+        <div class="panel contact-info">
+          <h2>Kontaktni podatki</h2>
+          <dl class="contact-dl">
+            <div>
+              <dt>Naslov</dt>
+              <dd>Ulica 1, 2000 Maribor</dd>
+            </div>
+            <div>
+              <dt>Telefon</dt>
+              <dd>+386 2 000 00 00</dd>
+            </div>
+            <div>
+              <dt>E-pošta</dt>
+              <dd><a href="mailto:info@cybershield.si">info@cybershield.si</a></dd>
+            </div>
+            <div>
+              <dt>Delovni čas</dt>
+              <dd>pon–pet 8:00–16:00</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="panel map-placeholder" aria-label="Zemljevid">
+          ZEMLJEVID
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <span>© 2026 CyberShield d.o.o.</span>
+      <a href="opis-storitve.html#pogosta-vprasanja">Pogosta vprašanja</a>
+      <a href="mailto:info@cybershield.si">info@cybershield.si</a>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.form-tab').forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        document.querySelectorAll('.form-tab').forEach(function (t) {
+          t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
+        });
+        document.querySelectorAll('.tab-panel').forEach(function (p) {
+          p.hidden = true;
+        });
+        tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
+        document.getElementById(tab.getAttribute('aria-controls')).hidden = false;
+      });
+    });
+
+    document.querySelectorAll('.tab-panel form').forEach(function (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        alert('Sporočilo poslano! Odgovorili vam bomo v najkrajšem možnem času.');
+        form.reset();
+      });
+    });
+  </script>
+</body>
+</html>
