@@ -18,7 +18,7 @@
 
 **Skupni predvideni čas:** 44,85 s (vključno z izmerjenim odzivom sistema).
 
-**Meritev R:** R = 0,02 s. Izmerjeno na objavljeni strani v brskalniku Chrome. Mediana petih ponovitev, od klika gumba do prikaza pojavnega okna.
+**Meritev R:** R = 0,02 s. Izmerjeno na objavljeni strani v brskalniku Chrome z odzivno skripto [`meri-odziv.js`](meri-odziv.js). Mediana petih ponovitev, od klika gumba »Pošlji« do prikaza pojavnega okna.
 
 ## Komentar
 Največ časa vzame tipkanje — vpis besedila v polje »Sporočilo« predstavlja skoraj polovico celotnega časa (20,49 s od 44,85 s). Predlog izboljšave: dodati predpripravljene predloge sporočil (npr. »Želim več informacij o storitvah«), ki bi uporabniku prihranile ročno tipkanje in zmanjšale število pritiskov tipk.
