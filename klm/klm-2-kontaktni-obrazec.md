@@ -1,6 +1,6 @@
 # KLM-02 – Pošiljanje splošnega sporočila prek kontaktnega obrazca
 
-**Avtor:** Kristjan Bratkovič (@Kr1stan56)  
+**Avtor:** Kristan Blaž(@Kr1stan56)  
 **Scenarij:** [TS-02](../testni-scenariji/scenarij-2-kontaktni-obrazec.md)
 
 Čas v sekundah: K = 0,28; P = 1,10; B = 0,10 (klik = 2B); H = 0,40; M = 1,35. R je odziv sistema.
