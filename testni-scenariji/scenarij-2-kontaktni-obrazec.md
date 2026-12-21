@@ -1,6 +1,6 @@
 # TS-02 – Pošiljanje splošnega sporočila prek kontaktnega obrazca
 
-**Avtor:** Kristjan Bratkovič (@Kr1stan56)  
+**Avtor:**  (@Kr1stan56)  
 **ID testa:** TS-02
 
 ## Namen
