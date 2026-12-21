@@ -1,0 +1,50 @@
+name: Publish CyberShield to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**.html'
+      - '.github/workflows/pages.yml'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare site files
+        shell: bash
+        run: |
+          test -f index.html
+          mkdir -p "$RUNNER_TEMP/cybershield-site"
+          git archive HEAD -- . \
+            ':(exclude,top).github' ':(exclude,top)figma_wireframi' \
+            ':(exclude,top,glob)*.md' ':(exclude,top)cybershield (1).pdf' \
+            | tar -xf - -C "$RUNNER_TEMP/cybershield-site"
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/cybershield-site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
